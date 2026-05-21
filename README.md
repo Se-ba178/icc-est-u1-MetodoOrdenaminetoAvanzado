@@ -1,18 +1,15 @@
-## Getting Started
+## Nombre:
+Christian Villa
+## Fecha :
+20/05/2026
+## Descripcion:
+*El dia de hoy en la practica hicimos los dos ultimos metodos faltantes y los mas eficientes en todo aspecto ademas de hacer un diagrama de como cada uno se va cambiando y dividiendo esta practica la hicimos en  `Draw.io`  ademas de en codigo aplicar el metodo de `Merge Sort`*
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
 
-## Folder Structure
 
-The workspace contains two folders by default, where:
+##  💻 *PRACTICA EN EL DRAW.IO*
+![alt text](<assents/Captura de pantalla 2026-05-20 192943.png>)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## ❄️ *RESULTADO DEL APP*
+![alt text](<assents/Captura de pantalla 2026-05-20 200844.png>)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
